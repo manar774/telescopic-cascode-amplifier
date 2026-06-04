@@ -1,0 +1,16 @@
+*.oa-
+*.cdslck
+*.cdslck.*
+adexl/
+*.rdb
+*.log
+*.sdb
+.oalib
+data.dm
+master.tag
+prop.cfg
+hierDesign.oa
+thumbnail_128x128.png
+cdsinfo.tag
+.DS_Store
+.sevSaveDir
